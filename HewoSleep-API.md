@@ -1,7 +1,6 @@
 HewoSleep V2 introduce the HewoSleep API so can other developers can use our API for their plugin.
 
-# HEWOSLEEP API
-## INSTALLATION GUIDE
+# INSTALLATION GUIDE
 ### MAVEN
 If you are using maven then add this to your `pom.yml`.
 ```
