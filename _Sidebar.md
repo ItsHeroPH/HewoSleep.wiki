@@ -1,2 +1,0 @@
-# HewoSleep API
-### Installation
