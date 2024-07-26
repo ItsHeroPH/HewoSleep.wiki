@@ -43,6 +43,9 @@
 
 returns the user that added to the manager
 
+
+***
+
 ### UserBuffsReceivedEvent
 [UserBuffsReceivedEvent](https://github.com/ItsHeroPH/HewoSleep/blob/2.0.0/src/main/java/com/github/itsheroph/hewosleep/api/events/user/UserBuffsReceivedEvent.java#L8) fires when user received a buff after the night skipped.
 
