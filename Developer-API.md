@@ -33,3 +33,11 @@
 	        implementation 'com.github.ItsHeroPH:HewoSleep:2.0.0'
 	}
 ```
+
+# Events
+## User Events
+### UserAddedEvent
+[UserAddedEvent](https://github.com/ItsHeroPH/HewoSleep/blob/2.0.0/src/main/java/com/github/itsheroph/hewosleep/api/events/user/UserAddedEvent.java#L5) fires when user is added to the [UserManager](https://github.com/ItsHeroPH/HewoSleep/blob/2.0.0/src/main/java/com/github/itsheroph/hewosleep/models/managers/UserManager.java#L18)
+
+**getUser()**
+returns [SleepUser](https://github.com/ItsHeroPH/HewoSleep/blob/2.0.0/src/main/java/com/github/itsheroph/hewosleep/models/SleepUser.java#L15)
