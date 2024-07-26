@@ -39,6 +39,17 @@
 ### UserAddedEvent
 [UserAddedEvent](https://github.com/ItsHeroPH/HewoSleep/blob/2.0.0/src/main/java/com/github/itsheroph/hewosleep/api/events/user/UserAddedEvent.java#L5) fires when user is added to the [UserManager](https://github.com/ItsHeroPH/HewoSleep/blob/2.0.0/src/main/java/com/github/itsheroph/hewosleep/models/managers/UserManager.java#L18)
 
-**getUser()**
+[SleepUser](https://github.com/ItsHeroPH/HewoSleep/blob/2.0.0/src/main/java/com/github/itsheroph/hewosleep/models/SleepUser.java#L15) **getUser()**
 
-returns [SleepUser](https://github.com/ItsHeroPH/HewoSleep/blob/2.0.0/src/main/java/com/github/itsheroph/hewosleep/models/SleepUser.java#L15)
+returns the user that added to the manager
+
+### UserBuffsReceivedEvent
+[UserBuffsReceivedEvent](https://github.com/ItsHeroPH/HewoSleep/blob/2.0.0/src/main/java/com/github/itsheroph/hewosleep/api/events/user/UserBuffsReceivedEvent.java#L8) fires when user received a buff after the night skipped.
+
+`SleepUser` **getUser()**
+
+returns the user that received a buff
+
+`List<PotionEffect>` **getBuffs()**
+
+returns the list of buff that user received
